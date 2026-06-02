@@ -567,19 +567,6 @@
       padding: 24px;
     }
 
-    .logro-badge {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: var(--secundario);
-      color: #1b1b1b;
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 800;
-      box-shadow: var(--sombra-suave);
-    }
-
     .logro-numero {
       font-size: 2.6rem;
       line-height: 1;
@@ -883,7 +870,7 @@
     }
 
     .footer-grid h3 {
-      color: var(--secundario);
+      color: var(--blanco);
       margin-top: 0;
     }
 
@@ -1188,7 +1175,7 @@
           </p>
           <div class="hero-actions">
             <a href="#que-es" class="btn">Conoce el proyecto</a>
-            <a href="#calculadora" class="btn btn-secondary">Usar calculadora</a>
+            <a href="#calculadora" class="btn" Usar calculadora</a>
             <a href="#contacto" class="btn btn-ghost">Contáctanos</a>
           </div>
         </div>
@@ -1413,7 +1400,6 @@
 
         <div class="grid-3">
           <article class="logro-card">
-            <div class="logro-badge">Base inicial</div>
             <div class="logro-header">📚 Repositorio organizado</div>
             <div class="logro-body">
               <div class="logro-numero">100+</div>
@@ -1425,7 +1411,6 @@
             </div>
           </article>
           <article class="logro-card">
-            <div class="logro-badge">Comenzando</div>
             <div class="logro-header dorado">🌱 Comunidad en formación</div>
             <div class="logro-body">
               <div class="logro-numero">10+</div>
@@ -1437,7 +1422,6 @@
             </div>
           </article>
           <article class="logro-card">
-            <div class="logro-badge">Siguiente paso</div>
             <div class="logro-header oscuro">🎯 Lo que viene</div>
             <div class="logro-body">
               <div class="logro-numero">2026</div>
@@ -1454,7 +1438,7 @@
 
     <section id="pomodoro" class="section">
       <div class="container">
-        <h2 class="section-title">🍅 Pomodoro</h2>
+        <h2 class="section-title">Pomodoro</h2>
         <p class="section-subtitle">Administra tu tiempo de estudio con esta técnica.</p>
 
         <div class="pomodoro-card">
@@ -1601,7 +1585,12 @@
             <div class="emoji-xl" aria-hidden="true">💬</div>
             <h3>Comunidad</h3>
             <p>Resuelve dudas, comparte experiencias y mantente al día con novedades y apoyo entre estudiantes.</p>
-            <a href="https://discord.com/invite/4ufxDqrJ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Unirse al Discord</a>
+            <a href="https://discord.gg/cF4yEvPTb"
+              target="_blank"
+             rel="noopener noreferrer"
+             class="btn">
+             Unirse al Discord
+            </a>
           </article>
           <article class="resource-card">
             <div class="emoji-xl" aria-hidden="true">🎤</div>
@@ -1805,7 +1794,11 @@
             <div class="emoji-xl" aria-hidden="true">💬</div>
             <h3 style="margin-top:0;">Discord</h3>
             <p>Únete a la comunidad activa para compartir apoyo, dudas y recursos.</p>
-            <a href="https://discord.com/invite/4ufxDqrJ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ingresar al servidor</a>
+            <a href="https://discord.gg/cF4yEvPTb"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+               Ingresar al servidor</a>
           </article>
         </div>
       </div>
@@ -1838,7 +1831,7 @@
         <div>
           <h3>Recursos</h3>
           <a href="#materiales">Banco de materiales</a><br>
-          <a href="https://discord.com/invite/4ufxDqrJ" target="_blank" rel="noopener noreferrer">Discord</a><br>
+          <a href="https://discord.gg/cF4yEvPTb"target="_blank" rel="noopener noreferrer">Discord</a><br>
           <span style="opacity:0.8;">Charlas: próximamente</span>
         </div>
         <div>
@@ -1963,15 +1956,29 @@
       const labelEl = document.createElement('label');
       labelEl.textContent = label;
 
-      const input = document.createElement('input');
-      input.type = 'number';
-      input.className = `input ${inputClass || ''}`.trim();
-      input.placeholder = placeholder;
-      input.step = step;
-      input.min = min;
-      input.max = max;
-      input.value = value ?? '';
-      input.inputMode = inputMode;
+const input = document.createElement('input');
+
+if (inputMode === 'decimal') {
+  input.type = 'text';
+  input.setAttribute('inputmode', 'decimal');
+} else {
+  input.type = 'number';
+}
+
+input.className = `input ${inputClass || ''}`.trim();
+input.placeholder = placeholder;
+input.step = step;
+input.min = min;
+input.max = max;
+input.value = value ?? '';
+input.inputMode = inputMode;
+
+// Permite usar coma o punto en teléfonos
+if (inputMode === 'decimal') {
+  input.addEventListener('input', () => {
+    input.value = input.value.replace(/[^0-9.,]/g, '');
+  });
+}
 
       field.appendChild(labelEl);
       field.appendChild(input);
@@ -2089,9 +2096,16 @@
       showSuccess('Ejemplo cargado: ahora solo te faltaría el 40% restante.');
     }
 
-    function toNumber(value) {
-      return Number.parseFloat(String(value).replace(',', '.'));
-    }
+function toNumber(value) {
+  if (value === null || value === undefined) return NaN;
+
+  return Number.parseFloat(
+    String(value)
+      .trim()
+      .replace(/\s/g, '')
+      .replace(',', '.')
+  );
+}
 
     function validateInputs(noteRows, passGrade) {
       const validNotes = [];
