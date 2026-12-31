@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elementalesuv.github.io/elementalesuv/sitemap.xml

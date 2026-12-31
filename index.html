@@ -1,51 +1,560 @@
-<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Elementales UV · Materiales y herramientas de estudio</title><meta name="description" content="Materiales por ramo, calculadora de notas y sesiones de estudio para Ingeniería Civil Industrial UV."><meta name="theme-color" content="#851925"><meta name="robots" content="noindex"><meta property="og:title" content="Elementales UV · Apoyo entre pares"><meta property="og:description" content="Banco de materiales, calculadora y Pomodoro para Ingeniería Civil Industrial UV."><meta property="og:image" content="https://jstk000.github.io/elementales-uv-demo/logo.png"><meta property="og:url" content="https://jstk000.github.io/elementales-uv-demo/"><link rel="icon" href="logo.png"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script><script defer src="grades.js"></script><script defer src="timer.js"></script></head><body><a class="skip" href="#herramientas">Saltar a herramientas</a><header>
-  <div class="wrap">
-    <a href="#" class="brand"><img src="logo.png" width="38" height="38" alt="">Elementales</a>
-    <nav id="navigation" aria-label="Principal"><a href="#materiales">Materiales</a><a href="#herramientas">Herramientas</a><a href="#comunidad">Comunidad</a><a href="#proyecto">El proyecto</a></nav>
-    <div class="controls"><button id="theme" class="control" aria-label="Modo oscuro" aria-pressed="false">◐</button><button id="menu" class="control compact" aria-controls="navigation" aria-expanded="false">Menú</button></div>
-  </div>
-</header>
-<main class="wrap">
-  <section class="hero">
-    <div>
-      <p class="eyebrow">Ingeniería Civil Industrial · UV</p>
-      <h1>Estudia con el apoyo <em>de tus pares.</em></h1>
-      <p class="lede">Encuentra guías, ejercicios y apuntes por ramo. Organiza tus notas y tus sesiones de estudio con Elementales.</p>
-      <div class="actions"><a href="#materiales" class="btn primary">Explorar materiales <span aria-hidden="true">↗</span></a><a href="#calculadora" class="btn">Calcular mis notas</a></div>
-    </div>
-    <section class="library" aria-label="Materiales por semestre">
-      <div class="library-head"><h2>Banco de materiales</h2><span class="count">Por semestre</span></div>
-      <form class="search" id="quickSearch" action="#materiales"><span class="glass" aria-hidden="true"></span><input type="search" id="quickQuery" aria-label="Buscar por ramo o código" placeholder="Buscar por ramo o código"><button>Buscar</button></form><ul class="curriculum"><li><a style="grid-template-columns:1fr auto" href="https://drive.google.com/drive/folders/1eQDVEBCu_BX0Uqq-ub5h8G0wyJvOEnJF?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>Primer semestre</span><span class="code">Drive</span></a></li><li><a style="grid-template-columns:1fr auto" href="https://drive.google.com/drive/folders/1qbgGWrg-VBxsv9TPVOs-xz74nEELdOPz?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>Segundo semestre</span><span class="code">Drive</span></a></li><li><a style="grid-template-columns:1fr auto" href="https://drive.google.com/drive/folders/1nnVAv0zOQJlzgPBfcBk03aeW1dRejkJF?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>Tercer semestre</span><span class="code">Drive</span></a></li></ul>
-    </section>
-  </section>
-  <section class="tools" id="herramientas">
-    <h2>Herramientas y comunidad</h2>
-    <div class="cards">
-      <a class="card" href="#calculadora"><span class="mark" aria-hidden="true">%</span><div><h3>Calculadora de notas</h3><p>Estima qué nota necesitas.</p></div><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="card" href="#pomodoro"><span class="mark" aria-hidden="true">◴</span><div><h3>Pomodoro</h3><p>Planifica sesiones de estudio.</p></div><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="card" href="#comunidad"><span class="mark" aria-hidden="true">○○</span><div><h3>Comunidad</h3><p>Comparte dudas y materiales.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-    </div>
-  </section>
-<section id="materiales" class="section"><p class="eyebrow">Biblioteca</p><h2>Banco de materiales</h2><p>Abre la carpeta del ramo o explora los recursos de tu semestre.</p>
-<div class="filters"><label>Buscar material<input type="search" id="query" placeholder="Nombre, ramo o código"></label><label>Semestre<select id="semester"><option value="">Todos</option><option value="1">Primero</option><option value="2">Segundo</option><option value="3">Tercero</option></select></label></div>
-<p id="matches" role="status"></p><ul class="folders" id="folders"><li data-tags="primer semestre general material academico" data-sem="1"><a href="https://drive.google.com/drive/folders/1eQDVEBCu_BX0Uqq-ub5h8G0wyJvOEnJF?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>SEMESTRE 1</small><strong>Primer Semestre</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="segundo semestre general material academico" data-sem="2"><a href="https://drive.google.com/drive/folders/1qbgGWrg-VBxsv9TPVOs-xz74nEELdOPz?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>SEMESTRE 2</small><strong>Segundo Semestre</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="tercer semestre general material academico" data-sem="3"><a href="https://drive.google.com/drive/folders/1nnVAv0zOQJlzgPBfcBk03aeW1dRejkJF?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>SEMESTRE 3</small><strong>Tercer Semestre</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="mat111 fundamentos matematicas primer semestre calculo" data-sem="1"><a href="https://drive.google.com/drive/folders/16SHlxyGYesEawV4SjtLYPe2nIv5ZcEOH?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>RAMO · SEMESTRE 1</small><strong>MAT111 – Fundamentos de las Matemáticas</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="qui121 quimica ingenieria primer semestre" data-sem="1"><a href="https://drive.google.com/drive/folders/1fYjP8j1r8Jh2j9yeAs-GH6XOrz9t3JVn?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>RAMO · SEMESTRE 1</small><strong>QUI121 – Química para Ingeniería</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="pro111 programacion fundamentos primer semestre" data-sem="1"><a href="https://drive.google.com/drive/folders/1-pGrcVzXZ5Dc5J4Mvz3IlHApevHEpyoS?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>RAMO · SEMESTRE 1</small><strong>PRO111 – Fundamentos de Programación</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="cfg111 desarrollo personal primer semestre" data-sem="1"><a href="https://drive.google.com/drive/folders/17ZWxZI3V9T81XHeJ2K-SeC64nOLxoxcB?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>RAMO · SEMESTRE 1</small><strong>CFG111 – Desarrollo Personal</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="logos universidad valparaiso recursos graficos" data-sem="0"><a href="https://drive.google.com/drive/folders/1oLyaB5IPbbDfVfNkEaALpZrp6oFdqBsr?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>COLECCIÓN</small><strong>Logos Universidad de Valparaíso</strong><span>Abrir en Drive ↗</span></a></li><li data-tags="biblioteca libros apoyo carrera" data-sem="0"><a href="https://drive.google.com/drive/folders/15tEOWkGEQ3sG9EFrEQc8l9F5C05qoknh?usp=drive_link" target="_blank" rel="noopener noreferrer"><small>COLECCIÓN</small><strong>Biblioteca (Libros)</strong><span>Abrir en Drive ↗</span></a></li></ul></section>
-<section id="calculadora" class="section"><p class="eyebrow">Herramientas de estudio</p><h2>Calculadora de notas</h2><p>Ingresa tus evaluaciones y sus ponderaciones. Deja en blanco la nota de una prueba pendiente o escribe una nota para simularla.</p>
-<div class="panel"><details id="rules"><summary>Reglas del ramo</summary><div class="filters">
-<label>Mínimo para eximirse<input id="direct" inputmode="decimal" value="4,0"></label>
-<label>Mínimo para ir a examen<input id="eligible" inputmode="decimal" value="3,0"></label>
-<label>Redondeo<select id="rounding"><option value="yes">A un decimal (3,95 → 4,0)</option><option value="no">Comparar el promedio exacto</option></select></label></div>
-<label>Ponderación del examen final (%) · opcional<input id="examWeight" inputmode="decimal" placeholder="Ej. 30"></label>
-<label>Mínimo para aprobar después del examen<input id="finalTarget" inputmode="decimal" value="4,0"></label>
-<p>Para el examen, la simulación pondera el promedio de presentación exacto y redondea el resultado final según la regla elegida.</p></details>
-<div id="rows"></div><div class="actions"><button id="add" class="btn">Agregar evaluación</button><button id="example" class="btn">Cargar ejemplo</button><button id="clear" class="text-btn">Limpiar</button></div>
-<div id="result" class="result" aria-live="polite"></div></div></section>
-<section id="pomodoro" class="section"><p class="eyebrow">Sesiones de estudio</p><h2>Pomodoro</h2><div class="timer panel">
-<div class="timer-face"><strong id="phase" role="status">Listo para estudiar</strong><div class="digits" id="clock" role="timer">25:00</div><span id="cycle">Ciclo 1 de 4</span></div><div><div class="filters"><label>Estudio (min)<select id="study"><option>15</option><option>20</option><option selected>25</option><option>30</option><option>35</option></select></label>
-<label>Descanso (min)<select id="rest"><option>3</option><option selected>5</option><option>10</option></select></label><label>Ciclos<select id="cycles"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label></div>
-<p id="plan"></p><div class="actions"><button class="btn primary" id="run">Iniciar</button><button class="btn" id="reset">Reiniciar</button></div></div></div></section>
-<section id="comunidad" class="section"><p class="eyebrow">Apoyo entre pares</p><h2>Comunidad</h2><p>Comparte dudas en Discord, sigue las novedades o envíanos material para el banco.</p><div class="actions"><a class="btn primary" href="https://discord.gg/7tEAatG78C" target="_blank" rel="noreferrer">Entrar a Discord</a><a class="btn" href="https://www.instagram.com/elementales_uv/" target="_blank" rel="noreferrer">Instagram</a><a class="btn" href="mailto:elementalesuv@gmail.com">Enviar correo</a></div></section>
-<section id="proyecto" class="section"><p class="eyebrow">El proyecto</p><h2>Hecho por estudiantes</h2><p>Elementales acompaña a quienes ingresan a Ingeniería Civil Industrial de la Universidad de Valparaíso. La letra <em>e</em> del logo representa el crecimiento exponencial del apoyo entre pares.</p>
-<details><summary>Misión, valores y avances</summary><p>Facilitamos el acceso a materiales académicos y la adaptación a la vida universitaria. Respeto, colaboración, responsabilidad, honestidad y excelencia guían el trabajo del equipo.</p><p>Hoy reunimos carpetas por semestre y ramo, herramientas de estudio y una comunidad en Discord. Las charlas y mentorías son parte de los próximos pasos.</p></details>
-<h3 class="subhead">Nuestro equipo</h3><ul class="people"><li><span class="initial" aria-hidden="true">IA</span><div><strong>Isidora Azócar González</strong><br>Coordinación Banco de Materiales</div></li><li><span class="initial" aria-hidden="true">SM</span><div><strong>Susan Madrid Wunsch</strong><br>Charlas y Mentorías</div></li><li><span class="initial" aria-hidden="true">YF</span><div><strong>Yahina Ferrada Muñoz</strong><br>Comunicación y Redes</div></li><li><span class="initial" aria-hidden="true">SR</span><div><strong>Sofia Romo Canales</strong><br>Comunicación y Redes</div></li><li><span class="initial" aria-hidden="true">CA</span><div><strong>Camila Allende Gálvez</strong><br>Logística y Organización</div></li><li><span class="initial" aria-hidden="true">JT</span><div><strong>José Tomás Piña Elgueda</strong><br>Encargado Operativo y Digital</div></li></ul><h3 class="subhead">Preguntas frecuentes</h3><details><summary>¿Quién puede usar Elementales?</summary><p>Está pensado principalmente para estudiantes de Ingeniería Civil Industrial de la UV, pero puede ser utilizado por cualquier estudiante que necesite apoyo académico.</p></details><details><summary>¿Tiene costo participar?</summary><p>No, es totalmente gratuito.</p></details><details><summary>¿Cómo agregamos material a la página?</summary><p>Puedes enviarlo a elementalesuv@gmail.com y posteriormente será integrado en nuestro Drive para que otros estudiantes puedan acceder.</p></details><details><summary>¿Puedo ser parte del equipo de Elementales?</summary><p>Puedes postular enviando un correo a elementalesuv@gmail.com con tu interés en ser parte del equipo de Elementales.</p></details></section>
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; media-src blob:; manifest-src 'self'; connect-src 'self' https://cdn.jsdelivr.net blob: data:; worker-src 'self' blob:; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Elementales UV · Materiales y herramientas de estudio</title>
+  <meta name="description" content="Malla curricular interactiva, materiales por ramo, calculadora de notas multirramo con lectura de capturas APPTUI UV y sesiones Pomodoro para Ingeniería Civil Industrial UV.">
+  <meta name="theme-color" content="#f9f6fa">
+  <link rel="canonical" href="https://elementalesuv.github.io/elementalesuv/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Elementales UV">
+  <meta property="og:title" content="Elementales UV · Apoyo entre pares">
+  <meta property="og:description" content="Malla interactiva de Ingeniería Civil Industrial UV, banco de materiales, calculadora de notas y Pomodoro.">
+  <meta property="og:image" content="https://elementalesuv.github.io/elementalesuv/logo.png">
+  <meta property="og:url" content="https://elementalesuv.github.io/elementalesuv/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Elementales UV · Materiales y herramientas de estudio">
+  <meta name="twitter:description" content="Malla interactiva, materiales, calculadora de notas y Pomodoro para Ingeniería Civil Industrial UV.">
+  <meta name="twitter:image" content="https://elementalesuv.github.io/elementalesuv/logo.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="icons/logo-96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="materials.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="grades.js"></script>
+  <script defer src="ocr.js"></script>
+  <script defer src="timer.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-</main><footer><div class="wrap"><strong>Elementales UV</strong> · Iniciativa estudiantil de Ingeniería Civil Industrial <a href="#">Volver al inicio</a></div></footer></body></html>
+  <header>
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" data-nav="inicio">
+        <img src="icons/logo-96.png" width="34" height="34" decoding="async" alt="">
+        <span>Elementales</span>
+      </a>
+
+      <nav id="navigation" aria-label="Principal">
+        <a href="#inicio" data-nav="inicio" aria-current="page">Inicio</a>
+        <a href="#materiales" data-nav="materiales">Materiales</a>
+        <a href="#calculadora" data-nav="calculadora">Calculadora</a>
+        <a href="#pomodoro" data-nav="pomodoro">
+          <span>Pomodoro</span>
+          <span id="navTimerBadge" class="nav-pill-badge" hidden></span>
+        </a>
+        <a href="#comunidad" data-nav="comunidad">Comunidad</a>
+      </nav>
+
+      <div class="controls">
+        <button id="install" class="control" type="button" hidden>Instalar</button>
+        <button id="theme" class="control" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false" title="Cambiar tema">◐</button>
+        <button id="menu" class="control compact" type="button" aria-controls="navigation" aria-expanded="false">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="wrap" tabindex="-1">
+    <noscript>
+      <p class="noscript-note">
+        JavaScript desactivado. Acceso directo a Drive:
+        <a href="https://drive.google.com/drive/folders/1eQDVEBCu_BX0Uqq-ub5h8G0wyJvOEnJF?usp=drive_link" target="_blank" rel="noopener noreferrer">Semestre I</a> ·
+        <a href="https://drive.google.com/drive/folders/1qbgGWrg-VBxsv9TPVOs-xz74nEELdOPz?usp=drive_link" target="_blank" rel="noopener noreferrer">Semestre II</a> ·
+        <a href="https://drive.google.com/drive/folders/1nnVAv0zOQJlzgPBfcBk03aeW1dRejkJF?usp=drive_link" target="_blank" rel="noopener noreferrer">Semestre III</a>.
+      </p>
+    </noscript>
+
+    <div id="offlineBanner" class="offline-banner" role="status" hidden>
+      Sin conexión: la calculadora, el Pomodoro y la malla referencial siguen activos en tu navegador.
+    </div>
+
+    <!-- VISTA 1: INICIO -->
+    <section id="inicio" class="view" data-view="inicio" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <p class="eyebrow">Ingeniería Civil Industrial · Universidad de Valparaíso</p>
+          <h1 id="hero-title">
+            <span class="hero-line">Estudia con el apoyo</span>
+            <span class="hero-line hero-coral">de tus pares.</span>
+          </h1>
+          <p class="lede">Encuentra guías, ejercicios y apuntes por ramo. Organiza tus notas y tus sesiones de estudio con Elementales.</p>
+          <div class="actions">
+            <a href="#materiales" class="btn primary" data-nav="materiales">Explorar malla →</a>
+            <a href="#calculadora" class="btn" data-nav="calculadora">Calculadora de notas</a>
+          </div>
+        </div>
+
+        <div class="hero-curve-panel" aria-hidden="true">
+          <svg class="hero-curve-svg" viewBox="0 0 280 180" preserveAspectRatio="xMidYMid meet">
+            <line class="curve-axis" x1="20" y1="154" x2="262" y2="154"></line>
+            <line class="curve-axis" x1="24" y1="18" x2="24" y2="158"></line>
+            <path class="curve-area" d="M 24 150 C 95 148, 152 138, 194 96 C 218 72, 236 42, 250 18 L 250 154 L 24 154 Z"></path>
+            <path class="curve-path" d="M 24 150 C 95 148, 152 138, 194 96 C 218 72, 236 42, 250 18"></path>
+            <circle class="curve-dot" cx="250" cy="18" r="4.5"></circle>
+            <text class="curve-label" x="196" y="42">eˣ</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="space-grid" aria-label="Espacios principales">
+        <a class="space-tile accent-red" href="#materiales" data-nav="materiales">
+          <div class="space-tile-head">
+            <span class="space-icon" aria-hidden="true">▦</span>
+            <span class="space-arrow" aria-hidden="true">→</span>
+          </div>
+          <h2>Malla y materiales</h2>
+          <span class="space-meta" id="homeCatalogSummary">17 disponibles · 11 semestres</span>
+        </a>
+
+        <a class="space-tile" href="#calculadora" data-nav="calculadora">
+          <div class="space-tile-head">
+            <span class="space-icon" aria-hidden="true">%</span>
+            <span class="space-arrow" aria-hidden="true">→</span>
+          </div>
+          <h2>Calculadora</h2>
+          <span class="space-meta" id="homeCalcSummary">Sin evaluaciones aún</span>
+        </a>
+
+        <a class="space-tile" href="#pomodoro" data-nav="pomodoro">
+          <div class="space-tile-head">
+            <span class="space-icon" aria-hidden="true">◴</span>
+            <span class="space-arrow" aria-hidden="true">→</span>
+          </div>
+          <h2>Pomodoro</h2>
+          <span class="space-meta" id="homePomoSummary">Hoy: 0 min estudiados</span>
+        </a>
+
+        <a class="space-tile" href="#comunidad" data-nav="comunidad">
+          <div class="space-tile-head">
+            <span class="space-icon" aria-hidden="true">○○</span>
+            <span class="space-arrow" aria-hidden="true">→</span>
+          </div>
+          <h2>Comunidad</h2>
+          <span class="space-meta">Discord, Instagram y equipo</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- VISTA 2: MALLA Y MATERIALES -->
+    <section id="materiales" class="view" data-view="materiales" aria-labelledby="materiales-title" hidden>
+      <div class="view-head">
+        <div class="view-head-copy">
+          <p class="eyebrow">Plan de estudios ICI UV</p>
+          <h2 id="materiales-title">Malla y materiales</h2>
+          <p>Haz clic en cualquier ramo para abrir su carpeta en Drive o llevarlo a tu calculadora.</p>
+        </div>
+        <div class="segmented" role="group" aria-label="Modo de visualización">
+          <button id="viewModeFull" type="button" aria-pressed="true">Malla completa</button>
+          <button id="viewModeSingle" type="button" aria-pressed="false">Por semestre</button>
+        </div>
+      </div>
+
+      <div class="malla-bar">
+        <input type="search" id="query" aria-label="Buscar ramo por nombre, tema o sigla" placeholder="Buscar ramo (ej. Cálculo, Álgebra, Física...)">
+        <div class="segmented" role="group" aria-label="Filtrar por disponibilidad">
+          <button type="button" data-avail="all" aria-pressed="true">Todos</button>
+          <button type="button" data-avail="available" aria-pressed="false">Disponibles</button>
+          <button type="button" data-avail="soon" aria-pressed="false">Próximamente</button>
+        </div>
+        <button id="clearFilters" class="text-btn" type="button" hidden>Limpiar</button>
+      </div>
+
+      <!-- Compact mobile selects so courses appear in the first mobile screen -->
+      <div class="mobile-malla-selects">
+        <label>
+          Área
+          <select id="mobileAreaSelect" aria-label="Filtrar por área formativa">
+            <option value="">Todas las áreas</option>
+            <option value="matematicas">Matemáticas</option>
+            <option value="ciencias">Ciencias</option>
+            <option value="ingenieria">Ingeniería</option>
+            <option value="gestion">Gestión</option>
+            <option value="formacion">Sello UV</option>
+          </select>
+        </label>
+        <label id="mobileSemesterWrap">
+          Semestre
+          <select id="mobileSemesterSelect" aria-label="Elegir semestre"></select>
+        </label>
+      </div>
+
+      <div class="malla-subbar">
+        <p id="matches" role="status"></p>
+        <div class="area-filter-bar" role="group" aria-label="Filtrar por línea formativa">
+          <button class="area-chip all" type="button" data-area="" aria-pressed="true">Todas las áreas</button>
+          <button class="area-chip matematicas" type="button" data-area="matematicas" aria-pressed="false"><span class="area-dot" aria-hidden="true"></span>Matemáticas</button>
+          <button class="area-chip ciencias" type="button" data-area="ciencias" aria-pressed="false"><span class="area-dot" aria-hidden="true"></span>Ciencias</button>
+          <button class="area-chip ingenieria" type="button" data-area="ingenieria" aria-pressed="false"><span class="area-dot" aria-hidden="true"></span>Ingeniería</button>
+          <button class="area-chip gestion" type="button" data-area="gestion" aria-pressed="false"><span class="area-dot" aria-hidden="true"></span>Gestión</button>
+          <button class="area-chip formacion" type="button" data-area="formacion" aria-pressed="false"><span class="area-dot" aria-hidden="true"></span>Sello UV</button>
+        </div>
+      </div>
+
+      <div id="semesterPicker" class="semester-picker" role="tablist" aria-label="Seleccionar semestre" hidden></div>
+
+      <div id="mallaBoard"></div>
+
+      <div id="materialsEmpty" class="empty-state" hidden>
+        <p>Sin coincidencias para este filtro.</p>
+        <button id="resetMaterials" class="btn small" type="button">Mostrar toda la malla</button>
+      </div>
+
+      <p class="malla-footnote">Malla referencial de 11 semestres · Semestres I al III con acceso directo a sus carpetas en Google Drive.</p>
+
+      <div class="collections-block" aria-labelledby="colecciones-title">
+        <div class="collections-head">
+          <h3 id="colecciones-title">Colecciones generales</h3>
+          <a href="mailto:elementalesuv@gmail.com?subject=Aporte%20de%20material%20Elementales%20UV">¿Tienes apuntes de otros semestres? Aportar →</a>
+        </div>
+        <div class="collections-grid" id="collectionsGrid"></div>
+      </div>
+    </section>
+
+    <!-- VISTA 3: CALCULADORA -->
+    <section id="calculadora" class="view" data-view="calculadora" aria-labelledby="calculadora-title" hidden>
+      <div class="view-head">
+        <div class="view-head-copy">
+          <p class="eyebrow">Simulación por ramo</p>
+          <h2 id="calculadora-title">Calculadora de notas</h2>
+          <p>Gestiona varios ramos con reglas independientes o importa tus notas desde una captura de APPTUI UV.</p>
+        </div>
+        <div class="actions">
+          <button id="openOcr" class="btn primary small" type="button">Importar captura APPTUI</button>
+        </div>
+      </div>
+
+      <div class="calc-summary-bar">
+        <div id="overviewCounts" class="overview-counts" aria-live="polite"></div>
+      </div>
+
+      <!-- ARIA fix: role="tablist" contains ONLY role="tab" buttons; "+ Nuevo ramo" sits outside -->
+      <div class="course-strip-wrap">
+        <div id="courseStrip" class="course-strip" role="tablist" aria-label="Ramos del semestre"></div>
+        <button id="addCourseBtn" type="button" class="course-add-tile">+ Nuevo ramo</button>
+      </div>
+
+      <div id="courseEditorPanel" class="panel" role="tabpanel">
+        <div class="course-toolbar">
+          <label>
+            Nombre del ramo
+            <input id="courseName" maxlength="60" placeholder="Ej. Cálculo Diferencial">
+          </label>
+          <div class="course-actions">
+            <button id="duplicateCourse" class="btn small" type="button">Duplicar</button>
+            <button id="deleteCourse" class="btn small danger-outline" type="button">Eliminar ramo</button>
+          </div>
+        </div>
+
+        <div id="undoBar" class="undo-bar" role="status" aria-live="polite" hidden>
+          <span id="undoMessage"></span>
+          <div class="actions">
+            <button id="undoAction" class="btn small primary" type="button">Deshacer</button>
+            <button id="dismissUndo" class="text-btn" type="button">Cerrar</button>
+          </div>
+        </div>
+
+        <!-- Visual priority: Result & Confirmed/Simulated progress bar right at top -->
+        <div class="calc-result-priority">
+          <div id="result" class="result" aria-live="polite"></div>
+          <div class="meter-wrap">
+            <div class="meter-label">
+              <span>Avance confirmado vs. simulado</span>
+              <span id="gradeMeterText">0 % confirmado</span>
+            </div>
+            <div class="meter-stack">
+              <progress id="gradeSimMeter" class="meter meter-sim" max="100" value="0" aria-hidden="true"></progress>
+              <progress id="gradeMeter" class="meter" max="100" value="0" aria-label="Porcentaje confirmado del ramo"></progress>
+            </div>
+          </div>
+        </div>
+
+        <details id="rules">
+          <summary>
+            Reglas del ramo
+            <span id="rulesBadge" class="summary-badge" hidden>Personalizadas</span>
+          </summary>
+          <div class="rules-grid">
+            <label>
+              Mínimo para eximirse
+              <input id="direct" inputmode="decimal" value="4,0">
+            </label>
+            <label>
+              Mínimo para examen
+              <input id="eligible" inputmode="decimal" value="3,0">
+            </label>
+            <label>
+              Redondeo
+              <select id="rounding">
+                <option value="yes">A un decimal (3,95 → 4,0)</option>
+                <option value="no">Promedio exacto</option>
+              </select>
+            </label>
+            <label>
+              Examen final (%) · opcional
+              <input id="examWeight" inputmode="decimal" placeholder="Ej. 30">
+            </label>
+            <label>
+              Mínimo tras examen
+              <input id="finalTarget" inputmode="decimal" value="4,0">
+            </label>
+          </div>
+          <p>El examen pondera el promedio de presentación exacto y redondea el resultado final según tu regla.</p>
+          <button id="resetRules" class="text-btn" type="button">Restablecer estándar (4,0 / 3,0)</button>
+        </details>
+
+        <div id="rows"></div>
+
+        <div class="actions">
+          <button id="add" class="btn" type="button">+ Evaluación</button>
+          <button id="example" class="btn" type="button">Cargar ejemplo</button>
+          <button id="clear" class="text-btn" type="button">Limpiar ramo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISTA 4: POMODORO (clock-first priority) -->
+    <section id="pomodoro" class="view" data-view="pomodoro" aria-labelledby="pomodoro-title" hidden>
+      <div class="view-head">
+        <div class="view-head-copy">
+          <p class="eyebrow">Enfoque</p>
+          <h2 id="pomodoro-title">Pomodoro</h2>
+          <p>El reloj continúa corriendo en la barra superior mientras usas otras pestañas.</p>
+        </div>
+      </div>
+
+      <div class="pomo-studio">
+        <div class="pomo-display">
+          <strong class="pomo-phase" id="phase" role="status">Listo para estudiar</strong>
+          <div class="digits" id="clock" role="timer">25:00</div>
+          <span class="pomo-cycle" id="cycle">Ciclo 1 de 4</span>
+          <progress id="timerMeter" class="meter" max="100" value="0" aria-label="Progreso del bloque"></progress>
+        </div>
+
+        <div class="pomo-controls">
+          <button class="btn primary" id="run" type="button">Iniciar</button>
+          <button class="btn" id="skip" type="button" hidden>Saltar bloque</button>
+          <button class="btn" id="reset" type="button">Reiniciar</button>
+          <button class="text-btn" id="mute" type="button" aria-pressed="false">Sonido: sí</button>
+          <button class="text-btn" id="testSound" type="button">Probar sonido</button>
+        </div>
+
+        <p class="pomo-plan" id="plan"></p>
+
+        <div class="pomo-secondary-bar">
+          <div class="pomo-presets" role="group" aria-label="Presets rápidos">
+            <button class="preset-btn" type="button" data-preset="25-5-4" aria-pressed="true">25 / 5 · Clásico</button>
+            <button class="preset-btn" type="button" data-preset="50-10-2" aria-pressed="false">50 / 10 · Profundo</button>
+            <button class="preset-btn" type="button" data-preset="15-3-4" aria-pressed="false">15 / 3 · Repaso</button>
+          </div>
+          <div class="daily-stat" id="dailyStudy" aria-live="polite">Hoy: <span>0 min</span></div>
+        </div>
+
+        <details id="customTimer">
+          <summary>Personalizar tiempos y ciclos</summary>
+          <div class="pomo-custom-grid">
+            <label>
+              Estudio (min)
+              <select id="study">
+                <option value="15">15</option>
+                <option value="20">20</option>
+                <option value="25" selected>25</option>
+                <option value="30">30</option>
+                <option value="35">35</option>
+                <option value="45">45</option>
+                <option value="50">50</option>
+              </select>
+            </label>
+            <label>
+              Descanso (min)
+              <select id="rest">
+                <option value="3">3</option>
+                <option value="5" selected>5</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+              </select>
+            </label>
+            <label>
+              Ciclos
+              <select id="cycles">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4" selected>4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </label>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- VISTA 5: COMUNIDAD Y PROYECTO (Discord featured priority) -->
+    <section id="comunidad" class="view" data-view="comunidad" aria-labelledby="comunidad-title" hidden>
+      <div class="view-head">
+        <div class="view-head-copy">
+          <p class="eyebrow">Apoyo entre pares</p>
+          <h2 id="comunidad-title">Comunidad y proyecto</h2>
+          <p>Comparte dudas en Discord, sigue las novedades o envíanos material para el banco.</p>
+        </div>
+      </div>
+
+      <div class="community-featured">
+        <div class="community-featured-copy">
+          <p class="eyebrow">Canal principal</p>
+          <h3>Discord Elementales UV</h3>
+          <p>Resuelve dudas por ramo, comparte consejos y estudia en comunidad con estudiantes de Ingeniería Civil Industrial UV.</p>
+        </div>
+        <a class="btn primary" href="https://discord.gg/7tEAatG78C" target="_blank" rel="noopener noreferrer">Entrar a Discord ↗</a>
+      </div>
+
+      <div class="community-secondary">
+        <a class="comm-card" href="https://www.instagram.com/elementales_uv/" target="_blank" rel="noopener noreferrer">
+          <small>NOVEDADES</small>
+          <strong>Instagram @elementales_uv</strong>
+          <p>Avisos de material nuevo, charlas y actividades ICI UV.</p>
+          <span class="folder-cta">Abrir Instagram ↗</span>
+        </a>
+
+        <a class="comm-card" href="mailto:elementalesuv@gmail.com">
+          <small>APORTES Y EQUIPO</small>
+          <strong>elementalesuv@gmail.com</strong>
+          <p>Envíanos apuntes de cualquier semestre o postula al equipo.</p>
+          <span class="folder-cta">Enviar correo →</span>
+        </a>
+      </div>
+
+      <div id="proyecto" class="project-layout">
+        <div class="project-about">
+          <h3>Sobre Elementales</h3>
+          <p>Iniciativa estudiantil para acompañar a quienes cursan Ingeniería Civil Industrial en la Universidad de Valparaíso. La <em>eˣ</em> del logo representa el crecimiento exponencial del apoyo entre pares.</p>
+          <p><strong>Privacidad:</strong> sin cookies ni rastreadores. Tus notas, capturas y Pomodoro se procesan y guardan únicamente en tu dispositivo.</p>
+          <details>
+            <summary>Misión, valores y próximos pasos</summary>
+            <p>Respeto, colaboración, responsabilidad, honestidad y excelencia guían el proyecto. Próximos pasos: ampliar el banco a semestres IV–XI, charlas y mentorías.</p>
+          </details>
+        </div>
+
+        <div class="project-team">
+          <h3>Nuestro equipo</h3>
+          <ul class="people">
+            <li><span class="initial" aria-hidden="true">IA</span><div><strong>Isidora Azócar González</strong><br>Banco de Materiales</div></li>
+            <li><span class="initial" aria-hidden="true">SM</span><div><strong>Susan Madrid Wunsch</strong><br>Charlas y Mentorías</div></li>
+            <li><span class="initial" aria-hidden="true">YF</span><div><strong>Yahina Ferrada Muñoz</strong><br>Comunicación y Redes</div></li>
+            <li><span class="initial" aria-hidden="true">SR</span><div><strong>Sofia Romo Canales</strong><br>Comunicación y Redes</div></li>
+            <li><span class="initial" aria-hidden="true">CA</span><div><strong>Camila Allende Gálvez</strong><br>Logística y Organización</div></li>
+            <li><span class="initial" aria-hidden="true">JT</span><div><strong>José Tomás Piña Elgueda</strong><br>Operativo y Digital</div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-block">
+        <h3>Preguntas frecuentes</h3>
+        <details>
+          <summary>¿Quién puede usar Elementales?</summary>
+          <p>Está pensado para Ingeniería Civil Industrial UV, pero es libre para cualquier estudiante.</p>
+        </details>
+        <details>
+          <summary>¿Tiene costo participar?</summary>
+          <p>No, es totalmente gratuito.</p>
+        </details>
+        <details>
+          <summary>¿Cómo sumamos material de semestres superiores?</summary>
+          <p>Envíalo a elementalesuv@gmail.com indicando ramo y semestre para integrarlo al Drive y a la malla.</p>
+        </details>
+        <details>
+          <summary>¿Puedo unirme al equipo?</summary>
+          <p>Sí, escríbenos a elementalesuv@gmail.com contándonos en qué área te gustaría apoyar.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over course detail drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="courseDrawer" class="course-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden></aside>
+
+  <!-- APPTUI UV Capture / Text Import Modal -->
+  <div id="ocrBackdrop" class="modal-backdrop" hidden></div>
+  <section id="ocrModal" class="ocr-modal" role="dialog" aria-modal="true" aria-labelledby="ocrTitle" hidden>
+    <div class="ocr-modal-head">
+      <h3 id="ocrTitle">Importar notas desde APPTUI UV</h3>
+      <button id="closeOcr" class="control" type="button" aria-label="Cerrar importador">×</button>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Método de importación">
+      <button id="ocrTabImage" type="button" aria-pressed="true">Desde captura (APPTUI UV)</button>
+      <button id="ocrTabText" type="button" aria-pressed="false">Pegar texto (sin conexión)</button>
+    </div>
+
+    <div id="ocrImagePane">
+      <div id="ocrDropzone" class="ocr-dropzone">
+        <p>Sube una captura de pantalla de <strong>Notas Parciales</strong> en APPTUI UV, arrástrala aquí o pégala con <strong>Ctrl + V</strong>.</p>
+        <div class="actions">
+          <button id="ocrPickBtn" class="btn primary small" type="button">Elegir captura de pantalla</button>
+          <input id="ocrFile" type="file" accept="image/*" class="sr-only" aria-label="Seleccionar captura de pantalla de notas">
+        </div>
+        <img id="ocrThumb" class="ocr-thumb" alt="Vista previa de la captura cargada" hidden>
+      </div>
+    </div>
+
+    <div id="ocrTextPane" hidden>
+      <label>
+        Pega tus notas (desde Portal Académico o cualquier lista con %)
+        <textarea id="ocrTextInput" placeholder="Ejemplo:&#10;PS1 25% 5&#10;PS2 25% 3,94&#10;PS3 30% 0"></textarea>
+      </label>
+      <div class="actions">
+        <button id="ocrParseText" class="btn primary small" type="button">Detectar evaluaciones</button>
+      </div>
+    </div>
+
+    <p id="ocrStatus" class="ocr-status" role="status" hidden></p>
+    <progress id="ocrMeter" class="meter" max="100" value="0" hidden></progress>
+
+    <div id="ocrPreview" class="ocr-preview" hidden>
+      <p id="ocrReviewHint" class="ocr-review-hint" hidden>Algunas lecturas pueden requerir confirmación. Revisa las filas resaltadas antes de aplicar.</p>
+      <label>
+        Nombre del ramo (opcional si creas uno nuevo)
+        <input id="ocrCourseName" maxlength="60" placeholder="Ej. Cálculo Diferencial">
+      </label>
+      <div class="ocr-preview-head" aria-hidden="true">
+        <span>Evaluación</span>
+        <span>%</span>
+        <span>Estado</span>
+        <span>Nota</span>
+        <span></span>
+      </div>
+      <div id="ocrRows"></div>
+      <p id="ocrSumNote" class="ocr-sum-note"></p>
+      <div class="actions">
+        <button id="ocrApplyCurrent" class="btn primary small" type="button">Aplicar al ramo actual</button>
+        <button id="ocrApplyNew" class="btn small" type="button">Crear ramo nuevo</button>
+      </div>
+    </div>
+
+    <p class="ocr-privacy">Tu captura se procesa directamente en tu navegador y nunca se sube a ningún servidor.</p>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-row">
+        <div><strong>Elementales UV</strong> · Ingeniería Civil Industrial</div>
+        <div class="footer-links">
+          <a href="#inicio" data-nav="inicio">Inicio</a>
+          <a href="#materiales" data-nav="materiales">Materiales</a>
+          <a href="#calculadora" data-nav="calculadora">Calculadora</a>
+          <a href="#pomodoro" data-nav="pomodoro">Pomodoro</a>
+          <a href="#comunidad" data-nav="comunidad">Comunidad</a>
+        </div>
+      </div>
+      <p class="footer-disclaimer">Iniciativa estudiantil independiente de apoyo entre pares; no representa oficialmente a la Universidad de Valparaíso.</p>
+    </div>
+  </footer>
+</body>
+</html>
